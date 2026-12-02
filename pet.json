@@ -1,0 +1,179 @@
+{
+  "id": "cauldron-codex-pet",
+  "displayName": "鼎灵",
+  "description": "以香炉为形的 Codex 桌面宠物，保留三炷香、烟气、橄榄绿釉面和几何纹饰。",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp",
+  "sourceReference": "references/source-character.png",
+  "atlas": {
+    "columns": 8,
+    "rows": 11,
+    "cellWidth": 192,
+    "cellHeight": 208,
+    "width": 1536,
+    "height": 2288
+  },
+  "rows": {
+    "idle": [
+      "idle-01",
+      "idle-02",
+      "idle-03",
+      "idle-04",
+      "idle-05",
+      "idle-06"
+    ],
+    "running-right": [
+      "running-right-01",
+      "running-right-02",
+      "running-right-03",
+      "running-right-04",
+      "running-right-05",
+      "running-right-06",
+      "running-right-07",
+      "running-right-08"
+    ],
+    "running-left": [
+      "running-left-01",
+      "running-left-02",
+      "running-left-03",
+      "running-left-04",
+      "running-left-05",
+      "running-left-06",
+      "running-left-07",
+      "running-left-08"
+    ],
+    "waving": [
+      "waving-01",
+      "waving-02",
+      "waving-03",
+      "waving-04"
+    ],
+    "jumping": [
+      "jumping-01",
+      "jumping-02",
+      "jumping-03",
+      "jumping-04",
+      "jumping-05"
+    ],
+    "failed": [
+      "failed-01",
+      "failed-02",
+      "failed-03",
+      "failed-04",
+      "failed-05",
+      "failed-06",
+      "failed-07",
+      "failed-08"
+    ],
+    "waiting": [
+      "waiting-01",
+      "waiting-02",
+      "waiting-03",
+      "waiting-04",
+      "waiting-05",
+      "waiting-06"
+    ],
+    "running": [
+      "running-01",
+      "running-02",
+      "running-03",
+      "running-04",
+      "running-05",
+      "running-06"
+    ],
+    "review": [
+      "review-01",
+      "review-02",
+      "review-03",
+      "review-04",
+      "review-05",
+      "review-06"
+    ]
+  },
+  "lookDirections": [
+    "000",
+    "022.5",
+    "045",
+    "067.5",
+    "090",
+    "112.5",
+    "135",
+    "157.5",
+    "180",
+    "202.5",
+    "225",
+    "247.5",
+    "270",
+    "292.5",
+    "315",
+    "337.5"
+  ],
+  "lookMapping": {
+    "000": {
+      "sourcePose": "front",
+      "approximate": true
+    },
+    "022.5": {
+      "sourcePose": "right",
+      "approximate": true
+    },
+    "045": {
+      "sourcePose": "right",
+      "approximate": true
+    },
+    "067.5": {
+      "sourcePose": "right",
+      "approximate": true
+    },
+    "090": {
+      "sourcePose": "right",
+      "approximate": true
+    },
+    "112.5": {
+      "sourcePose": "sleep",
+      "approximate": true
+    },
+    "135": {
+      "sourcePose": "top",
+      "approximate": true
+    },
+    "157.5": {
+      "sourcePose": "front",
+      "approximate": true
+    },
+    "180": {
+      "sourcePose": "back",
+      "approximate": true
+    },
+    "202.5": {
+      "sourcePose": "left",
+      "approximate": true
+    },
+    "225": {
+      "sourcePose": "left",
+      "approximate": true
+    },
+    "247.5": {
+      "sourcePose": "left",
+      "approximate": true
+    },
+    "270": {
+      "sourcePose": "left",
+      "approximate": true
+    },
+    "292.5": {
+      "sourcePose": "sleep",
+      "approximate": true
+    },
+    "315": {
+      "sourcePose": "top",
+      "approximate": true
+    },
+    "337.5": {
+      "sourcePose": "front",
+      "approximate": true
+    }
+  },
+  "motionNote": "动作行复用单张接触表姿态并做轻微缩放或垂直位移，不能表达真实挥手、步态或跳跃循环。跳跃行回退为正面姿态。",
+  "lookNote": "十六个方向格由正面、侧面、背面、俯视和闭眼姿态近似组成，不代表精确的视线方向。底视姿态在小尺寸下容易被看成四条腿，因此157.5和337.5方向回退为正面姿态。"
+}
